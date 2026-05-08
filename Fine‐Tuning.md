@@ -169,7 +169,9 @@ The cosine learning rate schedule [7] — a single half-cosine decay without war
 
 Gradient accumulation [see 2] simulates an effective batch size of 32 without requiring additional GPU memory per step:
 
-$$\text{effective\_batch} = \text{batch\_size} \times \text{grad\_accum\_steps} = 4 \times 8 = 32$$
+<!-- $$\text{effective\_batch} = \text{batch\_size} \times \text{grad\_accum\_steps} = 4 \times 8 = 32$$ -->
+
+$$\text{effective\\_batch} = \text{batch\\_size} \times \text{grad\\_accum\\_steps} = 4 \times 8 = 32$$
 
 ## Trainer
 
